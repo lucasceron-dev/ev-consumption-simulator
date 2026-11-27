@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local route API cache
+cache_rotas/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
